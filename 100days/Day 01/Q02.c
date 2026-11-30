@@ -1,4 +1,4 @@
-/*Q2. write a program to input two numbers and display their sum, difference, product, and quotient.*/
+/*2. write a program to input two numbers and display their sum, difference, product, and quotient.*/
 #include <stdio.h>
 int main()
 {
@@ -11,5 +11,5 @@ int main()
     printf("difference:%d\n" , a-b);
     printf("product:%d\n" , a*b);
     printf("quotient:%d\n" , a/b);
-      return 0;
+    return 0;
 }
